@@ -1,0 +1,56 @@
+.flipkart{
+    background-color: black;
+    padding: 10px 30px;
+    position:sticky;
+    top: 0px;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+}
+.flipkart a{
+    vertical-align: middle;
+    color: white;
+    text-decoration: none;
+    margin-right: 4%;
+    margin-left: 2%;
+}
+
+body{
+    background-image: url("https://img.freepik.com/free-photo/computer-mouse-paper-bags-blue-background-top-view_169016-43523.jpg?semt=ais_hybrid&w=740&q=80");
+    background-size: cover;
+    background-position: center;
+}
+
+.login {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.login h1 {
+    margin-top: 50px;
+}
+
+.login button{
+    text-align: center;
+    background-color:#1aff009c;
+}
+.login button:hover{
+    background-color: rgb(255, 255, 0);
+}
+
+.signup{
+    text-align: center;
+    margin-top: 200px;
+    color: red;
+}
+.signup a{
+    font-size: medium;
+    font-weight: bold;
+}
+.signup a:hover{
+    text-decoration: underline;
+}
